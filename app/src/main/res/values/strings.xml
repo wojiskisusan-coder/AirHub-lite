@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">AirHub Lite</string>
+    <string name="airhub_web_origin">https://air-hub-chats.vercel.app</string>
+    <string name="asset_statements">[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "web", "site": "https://air-hub-chats.vercel.app"}}]</string>
+    <string name="channel_incoming_calls_name">Incoming Calls</string>
+    <string name="channel_incoming_calls_desc">Full-screen ring alerts for incoming AirHub voice and video calls</string>
+    <string name="channel_messages_name">Encrypted Messages</string>
+    <string name="channel_messages_desc">Privacy-preserving alerts for new AirHub messages</string>
+    <string name="channel_unread_summary_name">Unread Catch-Up</string>
+    <string name="channel_unread_summary_desc">Hourly summary for missed encrypted messages while backgrounded</string>
+    <string name="sign_in_title">Connect AirHub Lite</string>
+    <string name="sign_in_subtitle">Sign in with your Google account to register this device for instant call wake-ups and encrypted message alerts.</string>
+    <string name="sign_in_button">Sign in with Google</string>
+    <string name="open_airhub_button">Open AirHub</string>
+    <string name="continue_to_airhub_button">Continue to AirHub</string>
+    <string name="welcome_setup_title">Welcome to AirHub</string>
+    <string name="welcome_setup_subtitle">Allow background alerts and lock-screen call wake-ups once so messages and calls pop up instantly while you chat in the browser.</string>
+    <string name="alert_settings_title">Alert Settings</string>
+    <string name="alert_settings_subtitle">Manage notifications, full-screen call alerts, battery optimization, and AirHub ringtones. Tap Open AirHub anytime to return to your chats.</string>
+    <string name="alert_settings_short_label">Alert Settings</string>
+    <string name="alert_settings_long_label">AirHub Alert &amp; Call Settings</string>
+    <string name="sign_out_button">Sign out</string>
+    <string name="call_answer_label">Accept</string>
+    <string name="call_decline_label">Decline</string>
+    <string name="incoming_video_call">Incoming Video Call</string>
+    <string name="incoming_voice_call">Incoming Voice Call</string>
+    <string name="incoming_encrypted_video_call">Incoming Encrypted Video Call</string>
+    <string name="incoming_encrypted_voice_call">Incoming Encrypted Voice Call</string>
+</resources>

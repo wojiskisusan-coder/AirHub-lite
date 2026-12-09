@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="alert_settings"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/alert_settings_short_label"
+        android:shortcutLongLabel="@string/alert_settings_long_label">
+        <intent
+            android:action="com.relayline.airhub.lite.ACTION_OPEN_ALERT_SETTINGS"
+            android:targetPackage="com.relayline.airhub.lite"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+</shortcuts>

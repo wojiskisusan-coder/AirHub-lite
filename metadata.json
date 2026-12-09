@@ -1,0 +1,6 @@
+{
+  "name": "AirHub Lite",
+  "description": "Lightweight Trusted Web Activity and native FCM call-wake companion for AirHub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
